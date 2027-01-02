@@ -1,0 +1,7 @@
+PASS: 1,974 unique nonmetropolitan county records; 69 integrated columns.
+States represented: 46. Rural subset (RUCC 8–9): 643.
+History records: 3,948; all counties have 2020 and 2022 rows.
+Counties with missing disease measure(s): 23.
+Counties with missing selected SDoH measure(s): 0.
+PASS: unique IDs, matched geography, valid ranges, source value preservation, and history linkage.
+No synthetic patients, synthetic labels or fabricated replacement values. Missing cells remain missing.

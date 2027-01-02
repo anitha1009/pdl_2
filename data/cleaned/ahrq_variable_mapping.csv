@@ -1,0 +1,7 @@
+Output column,Variable Name,Variable Label,Data Source
+median_age_ahrq,ACS_MEDIAN_AGE,Median age of total population,ACS
+lacking_complete_plumbing_pct,ACS_PCT_HU_PLUMBING,Percentage of housing units lacking complete plumbing facilities,ACS
+rucc_2013,AHRF_USDA_RUCC_2013,USDA Rural-Urban Continuum Code 2013,AHRF
+hospital_beds_per_1000,AHRF_HOSP_BED_RATE,"Total number of hospital beds per 1,000 population",AHRF
+primary_care_physicians_per_1000,AHRF_PHYS_PRIMARY_RATE,"Total number of non-federal primary care physicians per 1,000 population",AHRF
+rural_health_clinic_count,POS_TOT_RHC,Total number of Rural Health Clinics (RHCs),POS
