@@ -1,0 +1,31 @@
+{
+  "version": "1.0-real-us-community",
+  "row_unit": "county or county equivalent",
+  "primary_key": "community_id",
+  "scope": "US nonmetropolitan county equivalents (2013 RUCC 4-9) with all source identifiers matched",
+  "target": null,
+  "outcome_label_available": false,
+  "disease_indicators": [
+    "diabetes_age_adjusted_pct",
+    "hypertension_age_adjusted_pct",
+    "coronary_heart_disease_age_adjusted_pct",
+    "copd_age_adjusted_pct"
+  ],
+  "social_indicators": [
+    "poverty_under_150_pct",
+    "unemployment_pct",
+    "housing_cost_burden_pct",
+    "crowding_pct",
+    "no_vehicle_pct",
+    "uninsured_pct",
+    "no_high_school_diploma_pct",
+    "no_internet_pct",
+    "population_in_lila_tracts_pct",
+    "rural_population_in_lila_tracts_pct",
+    "lacking_complete_plumbing_pct",
+    "primary_care_physicians_per_1000",
+    "rural_health_clinic_count",
+    "hospital_beds_per_1000"
+  ],
+  "notes": "No ground-truth outcome. Not an individual member dataset. Do not train supervised risk prediction against invented labels or use estimated disease values as claims of individual risk. Use carefully documented descriptive/unsupervised analysis or obtain a real independent outcome."
+}
