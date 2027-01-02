@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+data/raw/
+synthea_sample_data_csv_latest/
+/cdcsvi.csv
+/data_dictionary.md
+data/clinical_members.csv
+data/member_outcomes.csv
+data/generate_dataset.py
