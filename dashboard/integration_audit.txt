@@ -1,0 +1,51 @@
+COMMUNITY DASHBOARD INTEGRATION AUDIT
+====================================
+
+Main dataset
+Rows: 1974
+Columns: 69
+Unique county IDs: 1974
+Missing values: 386
+
+Clinical scores
+Rows: 1974
+Columns: 9
+Unique county IDs: 1974
+Missing values: 0
+
+Multiple disease
+Rows: 1974
+Columns: 76
+Unique county IDs: 1974
+Missing values: 294
+
+Social explanations
+Rows: 1974
+Columns: 9
+Unique county IDs: 1974
+Missing values: 60
+
+Feature contributions
+Rows: 1974
+Columns: 13
+Unique county IDs: 1974
+Missing values: 0
+
+JOIN CHECKS
+-----------
+Clinical scores: missing from source=0, extra outside main=0
+Multiple disease: missing from source=0, extra outside main=0
+Social explanations: missing from source=0, extra outside main=0
+Feature contributions: missing from source=0, extra outside main=0
+After Clinical scores join: 1974 rows; unmatched=0
+After Multiple disease join: 1974 rows; unmatched=0
+After Social explanations join: 1974 rows; unmatched=0
+After Feature contributions join: 1974 rows; unmatched=0
+
+FINAL CHECKS
+------------
+Final rows: 1974
+Unique county IDs: 1974
+Missing clinical categories: 0
+Missing social profiles: 0
+Negative silhouette counties: 148
